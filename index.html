@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopSmart | Little Shopping Buddy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="page">
+
+    <header class="topbar">
+      <a href="#" class="logo">🧺 ShopSmart<span>.</span></a>
+      <div class="top-note">little lists, happy trips ♡</div>
+      <div class="avatar">🍓</div>
+    </header>
+
+    <main>
+      <section class="welcome">
+        <div>
+          <p class="eyebrow">YOUR LITTLE SHOPPING CORNER ✿</p>
+          <h1>Let's make shopping<br><span>feel like fun!</span></h1>
+          <p class="subtitle">A little list, a little planning, and a whole lot of happy shopping.</p>
+        </div>
+        <div class="hero-sticker">
+          <span class="sparkle">✦</span>
+          <div class="basket">🛍️</div>
+          <span class="sticker-note">shop happy!</span>
+          <span class="sparkle second">✧</span>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="stat-card">
+          <span class="stat-icon">📝</span>
+          <div><small>Things to buy</small><strong id="totalItems">0</strong></div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">🛒</span>
+          <div><small>Already picked</small><strong id="boughtItems">0</strong></div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">💰</span>
+          <div><small>Shopping total</small><strong id="totalCost">₹0.00</strong></div>
+        </div>
+      </section>
+
+      <div class="content-grid">
+
+        <section class="list-panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">YOUR CHECKLIST ✿</p>
+              <h2>Shopping list</h2>
+            </div>
+            <span class="tiny-sticker">made with love ♡</span>
+          </div>
+
+          <form id="itemForm" class="add-form">
+            <input id="itemName" type="text" placeholder="What do you need today? 🍓" required maxlength="60">
+            <div class="form-row">
+              <input id="itemQuantity" type="number" min="1" value="1" placeholder="Qty">
+              <input id="itemPrice" type="number" min="0" step="0.01" placeholder="Price ₹">
+              <select id="itemCategory">
+                <option value="Groceries">🥬 Groceries</option>
+                <option value="Fruits">🍓 Fruits</option>
+                <option value="Snacks">🍪 Snacks</option>
+                <option value="Dairy">🥛 Dairy</option>
+                <option value="Personal Care">🧴 Personal care</option>
+                <option value="Other">🎀 Other</option>
+              </select>
+            </div>
+            <button type="submit" class="add-button">+ Add to my list</button>
+          </form>
+
+          <div class="filters">
+            <button class="filter active" data-filter="all">Everything</button>
+            <button class="filter" data-filter="pending">To buy</button>
+            <button class="filter" data-filter="bought">Picked up ✓</button>
+          </div>
+
+          <div id="shoppingList" class="shopping-list"></div>
+
+          <div id="emptyState" class="empty-state">
+            <div>🧺</div>
+            <h3>Your basket is waiting!</h3>
+            <p>Add your first shopping item above.</p>
+          </div>
+
+          <div class="list-footer">
+            <span id="progressText">0 of 0 items picked up</span>
+            <button id="clearBought" class="text-button">Clear picked items</button>
+          </div>
+        </section>
+
+        <aside class="side-column">
+
+          <section class="budget-card">
+            <p class="eyebrow">A LITTLE MONEY MAGIC ✨</p>
+            <h2>My budget</h2>
+            <p class="muted">Keep your spending happy and healthy!</p>
+
+            <label for="budgetInput">Set your budget (₹)</label>
+            <input id="budgetInput" type="number" min="0" placeholder="e.g. 2000">
+
+            <div class="budget-numbers">
+              <div><small>Shopping total</small><strong id="budgetSpent">₹0.00</strong></div>
+              <div><small>Budget left</small><strong id="budgetLeft">₹0.00</strong></div>
+            </div>
+
+            <div class="progress-track">
+              <div id="budgetProgress" class="progress-fill"></div>
+            </div>
+            <p id="budgetMessage" class="budget-message">You've got this! 🌷</p>
+          </section>
+
+          <section class="note-card">
+            <div class="tape"></div>
+            <span class="note-icon">💌</span>
+            <h3>A tiny reminder</h3>
+            <p>Buy what you need, enjoy the little things, and don't forget to treat yourself!</p>
+            <div class="note-bottom">happy shopping ♡</div>
+          </section>
+
+          <section class="tip-card">
+            <span>🍒</span>
+            <div>
+              <strong>Shopping tip</strong>
+              <p>Check your list before heading out. Your future self will thank you!</p>
+            </div>
+          </section>
+
+        </aside>
+      </div>
+    </main>
+
+    <footer>
+      Made with ♡ and a little shopping magic.
+      <br>ShopSmart © 2026
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
